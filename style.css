@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background-color: rgba(209, 209, 209, 1);
+  padding: 100px;
+}
+main {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 98px 1fr;
+  gap: 20px;
+  grid-template-areas: "search sidebar" "board sidebar";
+}
+.search {
+  height: 100px;
+  grid-area: search;
+  border-radius: 8px;
+  padding: 8px;
+}
+.board {
+  grid-area: board;
+  border-radius: 8px;
+  padding: 25px;
+  overflow: auto;
+}
+.sidebar {
+  grid-area: sidebar;
+  grid-row: 1/3;
+  border-radius: 8px;
+  overflow: auto;
+}
